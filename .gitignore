@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Never, under any circumstance
+.env
+.env.*
+*.key
+*.pem
+data/
